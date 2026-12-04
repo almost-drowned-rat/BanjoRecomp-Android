@@ -2,7 +2,28 @@
   <img src="assets/icon_256.png" alt="Banjo: Recompiled for Android" width="160">
 </p>
 
-# Banjo: Recompiled — Android
+<h1 align="center">Banjo: Recompiled — Android</h1>
+
+<p align="center">
+  <b>Banjo-Kazooie, statically recompiled, running natively on Android - with touch buttons, full controller support and RetroArch shaders.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/almost-drowned-rat/BanjoRecomp-Android/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/almost-drowned-rat/BanjoRecomp-Android?label=release"></a>
+  <img alt="Android" src="https://img.shields.io/badge/platform-Android-3DDC84">
+  <a href="COPYING"><img alt="GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-blue"></a>
+</p>
+
+<p align="center">
+  <a href="#highlights">Highlights</a> ·
+  <a href="#play-in-three-steps">Play in three steps</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#menu">Menu</a> ·
+  <a href="#fixes-for-android">Fixes for Android</a> ·
+  <a href="#known-issues">Known issues</a> ·
+  <a href="#building">Building</a> ·
+  <a href="#credits-and-license">Credits</a>
+</p>
 
 The Android version of [Banjo: Recompiled](https://github.com/BanjoRecomp/BanjoRecomp): Banjo-Kazooie, statically
 recompiled, running natively on Android with touch buttons, full controller support and RetroArch shaders. Made
@@ -22,6 +43,25 @@ the Android port. Its Android layer comes from this account's
 > ⚠️ **No game files.** The app contains only this project's code. You need your own legally obtained ROM of
 > **Banjo-Kazooie (USA) 1.0** (NTSC-U, not Rev 1), sha1 `1fe1632098865f639e22c11b9a81ee8f29c75d7a`.
 
+## Highlights
+
+| | | |
+|---|---|---|
+| 🎮 | **Controller and touch** | - controllers work out of the box<br>- built-in handheld controls or a Bluetooth / USB pad<br>- touch buttons in the N64 layout<br>- **Automatic** hides them while a controller is used, a touch brings them back<br>- touch buttons moved, resized and switched one by one |
+| 📋 | **One menu for everything** | - **Back** opens it over the game<br>- the game's settings and the Android ones together<br>- sections on the left, settings as cards on the right<br>- controller or touch<br>- in the game's colour (blue, as its start screen) |
+| 🧩 | **Mods** | - Manage mods<br>- **Find mods**: the mods of Thunderstore with their pictures<br>- installed with one tap, with what they need<br>- the app uses the internet only for this<br>- code mods (`.nrm`), e.g. the Asset Expansion Pak<br>- **Install / switch mods (restart)** from the game |
+| 📺 | **RetroArch shaders** | - librashader<br>- import any slang shader pack (.zip)<br>- presets by folder, parameters kept per preset<br>- **Shader Resolution**: Original (240 lines), 2x or Full |
+| 🔧 | **GPU driver** | - Turnip drivers on Snapdragon (Adreno)<br>- **Install driver (.zip)**<br>- or the system driver<br>- fallbacks for GPUs without dual source blending (Mali) |
+| 🖼️ | **Graphics** | - picture with the cutscene aspect ratio<br>- quality and frame rate<br>- FPS readout<br>- always full screen |
+| ⚙️ | **Game options** | - Note & Jinjo Saving<br>- camera mode and sensitivity<br>- invert options |
+| 💾 | **Updates** | - install over the previous version<br>- saves are kept<br>- automatic through Obtainium<br>- its own app ID, next to other Banjo apps |
+
+## Play in three steps
+
+1. **Download** the `.apk` from the [latest release](https://github.com/almost-drowned-rat/BanjoRecomp-Android/releases/latest) and install it.
+2. **Start Banjo: Recompiled, choose Load ROM** and pick your own ROM of Banjo-Kazooie (USA) 1.0 - it is checked and copied into the app.
+3. **Play** - the game starts; **Back** opens the menu.
+
 ## Install
 
 1. Download the `.apk` from the [Releases](../../releases) page and open it on the device (allow installing apps
@@ -32,8 +72,12 @@ the Android port. Its Android layer comes from this account's
 Updates install over the previous version and keep your saves. To get them automatically, add this repository to
 [Obtainium](https://github.com/ImranR98/Obtainium) (`https://github.com/almost-drowned-rat/BanjoRecomp-Android`).
 
-Needs Android 8.0 or newer, a 64-bit (arm64) device and a GPU with Vulkan. App ID
-`io.github.almostdrownedrat.banjo` — it installs next to other Banjo apps.
+| | |
+|---|---|
+| System | Android 8.0 or newer, 64-bit (arm64) |
+| Graphics | a GPU with Vulkan |
+| Game | your own ROM of Banjo-Kazooie (USA) 1.0 (NTSC-U, not Rev 1) |
+| App ID | `io.github.almostdrownedrat.banjo` — it installs next to other Banjo apps |
 
 ## Controls
 
@@ -72,7 +116,7 @@ The sections:
   need) with one tap (the app uses the internet only for this). In the game, **Install / switch mods (restart)** restarts the
   app to the start screen, where mods are installed and turned on or off.
 
-There are no window mode options (always full screen).
+Always full screen.
 
 ### Shaders and GPU driver
 
